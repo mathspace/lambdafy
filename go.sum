@@ -24,8 +24,8 @@ github.com/aws/aws-sdk-go-v2/service/ec2 v1.341.0 h1:NvtY2nTE0PZeUeYlR/BB5xedUF3
 github.com/aws/aws-sdk-go-v2/service/ec2 v1.341.0/go.mod h1:5sMueYq4QuoMZ1Ruh/q75UF9OdVKf0OndZlT23Jqs5Y=
 github.com/aws/aws-sdk-go-v2/service/ecr v1.66.6 h1:BLPDoTpiLhoMZd2QfAbSC6QWbLEd/KYcsps9rKrqlig=
 github.com/aws/aws-sdk-go-v2/service/ecr v1.66.6/go.mod h1:hbHHpYZ/29gAnar+fh7C0BpL/ELXMwxh2q7ZqXSZePI=
-github.com/aws/aws-sdk-go-v2/service/iam v1.64.5 h1:14GZ+z05ntZkgfUT/snvrs+hE+SODOflfQPugMAzOlU=
-github.com/aws/aws-sdk-go-v2/service/iam v1.64.5/go.mod h1:YWSLkwCkgNF2N/2nGgkGDCiDg1wEVZvJWVZgPu14FbQ=
+github.com/aws/aws-sdk-go-v2/service/iam v1.64.9 h1:pyH8TOrkDBjusRhBK65ZbR6BM44NSnETS9FmftzvXS0=
+github.com/aws/aws-sdk-go-v2/service/iam v1.64.9/go.mod h1:FIhVsh6qZ+3UuCVaokccJo1uvVQk053YedQeR97A60E=
 github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.33 h1:sPSsDkI3sJxk2u3lWSEjy6mw5SrMqGRiqbRpmMkrYqo=
 github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.33/go.mod h1:24yxGt+nd18jR99/rKh3pu25wZguyF4zxLHjQxdYg8I=
 github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.11 h1:PO7Tx443ecMI00nIxDrT99DVcbeMBQ6BUtJlDMRnY24=
