@@ -28,8 +28,8 @@ github.com/aws/aws-sdk-go-v2/service/iam v1.64.9 h1:pyH8TOrkDBjusRhBK65ZbR6BM44N
 github.com/aws/aws-sdk-go-v2/service/iam v1.64.9/go.mod h1:FIhVsh6qZ+3UuCVaokccJo1uvVQk053YedQeR97A60E=
 github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.33 h1:sPSsDkI3sJxk2u3lWSEjy6mw5SrMqGRiqbRpmMkrYqo=
 github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.33/go.mod h1:24yxGt+nd18jR99/rKh3pu25wZguyF4zxLHjQxdYg8I=
-github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.11 h1:PO7Tx443ecMI00nIxDrT99DVcbeMBQ6BUtJlDMRnY24=
-github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.11/go.mod h1:n/9RixikO12YvNomZLP8k4TgUSoEkT1W23QIrpFAPvw=
+github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.21 h1:JJeP2kcewcEsJ415wvnURP8cPkYdPB6YDYbX+AQPld0=
+github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.21/go.mod h1:I8cf1HPh/5YwP4ng0CXgRobUoHmOPCc3VqGyBZZJfps=
 github.com/aws/aws-sdk-go-v2/service/lambda v1.113.3 h1:oSHldse7GDHpdq81XeAJnhIbsdDKP9bMIt00G8W6uXI=
 github.com/aws/aws-sdk-go-v2/service/lambda v1.113.3/go.mod h1:Y//K046w4uhiR3o77beo/y52Jv2uEY13iJ+3+jicLO8=
 github.com/aws/aws-sdk-go-v2/service/scheduler v1.25.5 h1:WkUwjR4T+BP6U/aoAr7WO7idyn/pUc4TpBecf1lDoCc=
